@@ -14,5 +14,5 @@ Into Ballet, Tennis and stock market.
 
 - [wytwornia.waw.pl](https://wytwornia.waw.pl/): website for a restaurant and event venue in a Warsaw film studio.
 - [lecture_transcription_system](https://github.com/usnarr/lecture_transcription_system): lecture transcription with Whisper on GPU workers, plus AI summaries.
-- [bet-assistant](https://github.com/usnarr/bet-assistant): auditable pre-match tennis prediction and bet evaluation.
+
 
