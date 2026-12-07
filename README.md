@@ -3,7 +3,7 @@ Into Ballet, Tennis and stock market.
 
 **Building**
 
-- [ThesisCheck](https://github.com/usnarr/thesis-engine): a local LLM advisor that tests your investment thesis against real market data and recommends a strategy.
+- [ThesisCheck](https://github.com/usnarr/thesis-engine): an advisor that tests your investment thesis against real market data and recommends a strategy.
 
 **Projects**
 
