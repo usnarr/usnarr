@@ -16,3 +16,5 @@ Into Ballet, Tennis and stock market.
 - [lecture_transcription_system](https://github.com/usnarr/lecture_transcription_system): lecture transcription with Whisper on GPU workers, plus AI summaries.
 
 
+
+![Kitri turns fouettés in Don Quixote](kitri.gif)
