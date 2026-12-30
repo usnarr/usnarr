@@ -17,4 +17,4 @@ Into Ballet, Tennis and stock market.
 
 
 
-![Kitri on stage in Don Quixote](kitri.gif)
+![Kitri on stage in Don Quixote](kitri-don-quixote.gif)
